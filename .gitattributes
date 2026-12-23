@@ -1,0 +1,4 @@
+# lnmx:language
+* linguist-language=Python
+README.md linguist-documentation
+docs/** linguist-documentation
